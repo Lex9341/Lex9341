@@ -14,8 +14,8 @@ I build products end to end: **Flutter apps** for phones and desktops, **backend
 I care about software that works offline, keeps secrets on the server and says honestly what's finished and what isn't.
 
 ```yaml
-focus:    mobile (Flutter) · backend (Node / Django) · web (React) · games (Canvas / Android)
-building: VOID SURVIVOR 2.x · Flip Focus · ChessArena
+focus:    mobile (Flutter) · backend (Node / Django) · web (React) · games (Godot / Android)
+building: Eldaria (Godot 4) · Flip Focus · ChessArena
 os:       Arch Linux + Hyprland
 ```
 
@@ -23,7 +23,7 @@ os:       Arch Linux + Hyprland
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,ts,js,react,vite,tailwind,nodejs,express,python,django&perline=11" alt="Languages and frameworks"><br>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,prisma,firebase,docker,androidstudio,java,linux,arch,git,blender&perline=11" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=godot,postgres,sqlite,prisma,firebase,docker,androidstudio,linux,arch,git,blender&perline=11" alt="Tools">
 </p>
 
 ## 🚀 Featured projects
@@ -32,13 +32,12 @@ os:       Arch Linux + Hyprland
 <tr>
 <td width="50%" valign="top">
 
-### ⚔️ VOID SURVIVOR
-<img src="assets/void-survivor.jpg" alt="VOID SURVIVOR">
+### ⚔️ [Eldaria: Shattered Sky](https://lex9341.github.io/project-evolution-tree/#/projects/eldaria)
+<img src="assets/eldaria.jpg" alt="Eldaria: Shattered Sky concept art">
 
-An anime roguelite survival game for Android, built on a hand-written **Canvas 2D engine** (16k lines of JS). It has 36 enemies, 6 bosses, 9 heroes, weapon evolutions, a Daily Run, Play Games leaderboards and fair monetization.
+A **story action-RPG** in a shattered sky world, and the full remake of my game VOID SURVIVOR in **Godot 4**. It has a free third-person camera, hands-on MLBB-style combat, factions and choices the world remembers. Coming to Android and PC.
 
-`JavaScript` `Canvas` `Android` `Play Billing`
-· [privacy policy](https://lex9341.github.io/void-survival-privacy/)
+`Godot 4` `GDScript` `Android` `PC`
 
 </td>
 <td width="50%" valign="top">

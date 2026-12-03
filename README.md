@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://lex9341.github.io/project-evolution-tree/"><img src="https://img.shields.io/badge/Portfolio-Evolution%20Tree-2ea043?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="https://t.me/AKAI_done"><img src="https://img.shields.io/badge/Telegram-@AKAI__done-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://www.linkedin.com/in/merdan-давронбеков-531ba7356/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 

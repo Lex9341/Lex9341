@@ -84,14 +84,10 @@ My **animated portfolio and living changelog**. Every project is drawn as a vers
 
 </details>
 
-## 🐍 Activity
+## 📈 Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lex9341/Lex9341/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lex9341/Lex9341/output/snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Lex9341/Lex9341/output/snake.svg">
-  </picture>
+  <img src="https://ghchart.rshah.org/a855f7/Lex9341" alt="Contribution graph" width="100%">
 </p>
 
 <p align="center"><sub>Thanks for stopping by ✌️</sub></p>
